@@ -5,7 +5,9 @@ emit the chunk matrix for the fan-out.
 Spec resolution:
   - workflow_dispatch: $SPEC_INPUT (a repo path) wins.
   - push: the newest jobs/pending/*.json added or modified in the push
-    event payload ($GITHUB_EVENT_PATH) wins.
+    event payload ($GITHUB_EVENT_PATH) wins. API-created commits carry
+    null file lists in the payload, so a git fallback (diff of HEAD in
+    the checkout) covers connector dispatches.
 
 Outputs (to $GITHUB_OUTPUT): job_id, job_type, chunks, spec, matrix.
 """
@@ -32,16 +34,24 @@ def resolve_spec():
                     candidates.append(path)
         if candidates:
             return candidates[-1]
-        # DIAGNOSTIC (added 17 Dec 2026): dump the payload shape so the
-        # resolution failure can be fixed from evidence, not guesses.
-        print("DIAG event keys:", sorted(event.keys()))
-        print("DIAG commits:", len(event.get("commits", [])))
-        for c in event.get("commits", []):
-            print("DIAG commit added:", c.get("added"), "modified:", c.get("modified"))
-        hc = event.get("head_commit") or {}
-        print("DIAG head_commit added:", hc.get("added"), "modified:", hc.get("modified"))
-        print("DIAG ref:", event.get("ref"), "pusher:", (event.get("pusher") or {}).get("name"),
-              "sender:", (event.get("sender") or {}).get("login"))
+    # Fallback (17 Dec 2026): for commits created through the GitHub API,
+    # the push event payload carries added/modified as null — measured on
+    # run 50048178914. Resolve from the checkout instead: deepen the
+    # shallow clone, then take the pending specs changed by HEAD itself.
+    # Each run checks out its own triggering SHA, so this stays correct
+    # when several dispatches land close together.
+    import subprocess
+
+    subprocess.run(["git", "fetch", "--deepen=100", "origin"],
+                   capture_output=True)
+    out = subprocess.run(
+        ["git", "diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD"],
+        capture_output=True, text=True)
+    git_candidates = [p for p in out.stdout.splitlines()
+                      if p.startswith("jobs/pending/") and p.endswith(".json")]
+    if git_candidates:
+        print(f"resolved spec via git fallback: {git_candidates[-1]}")
+        return git_candidates[-1]
     raise SystemExit("could not resolve a job spec for this event")
 
 
