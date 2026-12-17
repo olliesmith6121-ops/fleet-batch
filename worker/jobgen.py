@@ -1,1 +1,29 @@
-IiIiRGV0ZXJtaW5pc3RpYyBzeW50aGV0aWMtZGF0YSBnZW5lcmF0aW9uLCBzaGFyZWQgYnkgdGhlIHdvcmtlciBhbmQgdGhlCmV4YW1wbGUtc3BlYyBnZW5lcmF0b3IuIEV2ZXJ5dGhpbmcgaGVyZSBpcyBzeW50aGV0aWM6IG5vIHJlYWwgZGF0YSwgbm8Kc2VjcmV0cywgbm8gcGVyc29uYWwgaW5mb3JtYXRpb24gZXZlciBwYXNzZXMgdGhyb3VnaCB0aGlzIHJlcG8uIiIiCmltcG9ydCByYW5kb20KCgpkZWYgYmxvYl9mb3Ioc2VlZDogaW50LCBzaXplOiBpbnQpIC0+IGJ5dGVzOgogICAgIiIiRGV0ZXJtaW5pc3RpYyBwc2V1ZG8tcmFuZG9tIGJsb2Igb2YgYHNpemVgIGJ5dGVzIGZyb20gYHNlZWRgLiIiIgogICAgcmV0dXJuIHJhbmRvbS5SYW5kb20oc2VlZCkucmFuZGJ5dGVzKHNpemUpCgoKZGVmIGltYWdlX2J5dGVzKHNlZWQ6IGludCwgd2lkdGg6IGludCwgaGVpZ2h0OiBpbnQpIC0+IGJ5dGVzOgogICAgIiIiRGV0ZXJtaW5pc3RpYyBzeW50aGV0aWMgJ2ltYWdlJyBhcyByYXcgUkdCIGJ5dGVzICh3KmgqMykuCgogICAgQSBzbW9vdGggZ3JhZGllbnQgZGVyaXZlZCBmcm9tIHRoZSBzZWVkLCBzbyBkaWZmZXJlbnQgc2VlZHMgZ2l2ZQogICAgZGlmZmVyZW50IGJ5dGVzIGJ1dCB0aGUgc2FtZSBzZWVkIGFsd2F5cyBnaXZlcyB0aGUgc2FtZSBpbWFnZS4KICAgICIiIgogICAgcm5nID0gcmFuZG9tLlJhbmRvbShzZWVkKQogICAgYmFzZV9yLCBiYXNlX2csIGJhc2VfYiA9IHJuZy5yYW5kcmFuZ2UoMjU2KSwgcm5nLnJhbmRyYW5nZSgyNTYpLCBybmcucmFuZHJhbmdlKDI1NikKICAgIHJvdyA9IGJ5dGVhcnJheSh3aWR0aCAqIDMpCiAgICBvdXQgPSBieXRlYXJyYXkod2lkdGggKiBoZWlnaHQgKiAzKQogICAgZm9yIHkgaW4gcmFuZ2UoaGVpZ2h0KToKICAgICAgICBmb3IgeCBpbiByYW5nZSh3aWR0aCk6CiAgICAgICAgICAgIGkgPSB4ICogMwogICAgICAgICAgICByb3dbaV0gPSAoYmFzZV9yICsgeCArIHkpICUgMjU2CiAgICAgICAgICAgIHJvd1tpICsgMV0gPSAoYmFzZV9nICsgeCAqIDIpICUgMjU2CiAgICAgICAgICAgIHJvd1tpICsgMl0gPSAoYmFzZV9iICsgeSAqIDMpICUgMjU2CiAgICAgICAgb3V0W3kgKiB3aWR0aCAqIDM6KHkgKyAxKSAqIHdpZHRoICogM10gPSByb3cKICAgIHJldHVybiBieXRlcyhvdXQpCg==
+"""Deterministic synthetic-data generation, shared by the worker and the
+example-spec generator. Everything here is synthetic: no real data, no
+secrets, no personal information ever passes through this repo."""
+import random
+
+
+def blob_for(seed: int, size: int) -> bytes:
+    """Deterministic pseudo-random blob of `size` bytes from `seed`."""
+    return random.Random(seed).randbytes(size)
+
+
+def image_bytes(seed: int, width: int, height: int) -> bytes:
+    """Deterministic synthetic 'image' as raw RGB bytes (w*h*3).
+
+    A smooth gradient derived from the seed, so different seeds give
+    different bytes but the same seed always gives the same image.
+    """
+    rng = random.Random(seed)
+    base_r, base_g, base_b = rng.randrange(256), rng.randrange(256), rng.randrange(256)
+    row = bytearray(width * 3)
+    out = bytearray(width * height * 3)
+    for y in range(height):
+        for x in range(width):
+            i = x * 3
+            row[i] = (base_r + x + y) % 256
+            row[i + 1] = (base_g + x * 2) % 256
+            row[i + 2] = (base_b + y * 3) % 256
+        out[y * width * 3:(y + 1) * width * 3] = row
+    return bytes(out)
