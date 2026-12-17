@@ -32,6 +32,16 @@ def resolve_spec():
                     candidates.append(path)
         if candidates:
             return candidates[-1]
+        # DIAGNOSTIC (added 17 Dec 2026): dump the payload shape so the
+        # resolution failure can be fixed from evidence, not guesses.
+        print("DIAG event keys:", sorted(event.keys()))
+        print("DIAG commits:", len(event.get("commits", [])))
+        for c in event.get("commits", []):
+            print("DIAG commit added:", c.get("added"), "modified:", c.get("modified"))
+        hc = event.get("head_commit") or {}
+        print("DIAG head_commit added:", hc.get("added"), "modified:", hc.get("modified"))
+        print("DIAG ref:", event.get("ref"), "pusher:", (event.get("pusher") or {}).get("name"),
+              "sender:", (event.get("sender") or {}).get("login"))
     raise SystemExit("could not resolve a job spec for this event")
 
 
