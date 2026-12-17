@@ -1,0 +1,115 @@
+name: fleet-batch
+
+# Dispatch routes:
+#   1. workflow_dispatch - pick a spec path by hand (repo Actions tab / API).
+#   2. push a spec to jobs/pending/*.json - the push IS the dispatch.
+#      (This is how Maestro dispatches through the GitHub connector:
+#      committing one JSON file starts exactly one run.)
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "Path to the job spec JSON"
+        required: true
+        default: "jobs/examples/sha256-verify.json"
+  push:
+    paths:
+      - "jobs/pending/*.json"
+
+permissions:
+  contents: write # the collect job commits the merged result back
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      job_id: ${{ steps.plan.outputs.job_id }}
+      job_type: ${{ steps.plan.outputs.job_type }}
+      chunks: ${{ steps.plan.outputs.chunks }}
+      spec: ${{ steps.plan.outputs.spec }}
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        run: python3 tools/plan.py
+        env:
+          SPEC_INPUT: ${{ inputs.spec }}
+
+  work:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run chunk ${{ matrix.chunk }}
+        run: >
+          python3 worker/run_job.py
+          --spec "${{ needs.plan.outputs.spec }}"
+          --chunk ${{ matrix.chunk }}
+          --out "chunk-result-${{ matrix.chunk }}.json"
+      - name: Upload chunk result (artifact)
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ needs.plan.outputs.job_id }}-${{ matrix.chunk }}
+          path: chunk-result-${{ matrix.chunk }}.json
+          retention-days: 7
+      # Optional R2 landing: runs only when the repo's R2 secrets exist.
+      # Secrets are placed by the repo owner - never committed, never in code.
+      - name: Check R2 configuration
+        id: r2check
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+        run: |
+          if [ -n "$R2_ACCESS_KEY_ID" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Upload chunk result to R2 (optional)
+        if: steps.r2check.outputs.enabled == 'true'
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: >
+          aws s3 cp "chunk-result-${{ matrix.chunk }}.json"
+          "s3://$R2_BUCKET/${{ needs.plan.outputs.job_id }}/chunk-${{ matrix.chunk }}.json"
+          --endpoint-url "https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com"
+
+  collect:
+    needs: [plan, work]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download chunk results
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-${{ needs.plan.outputs.job_id }}-*
+          merge-multiple: true
+          path: chunk-results
+      - name: Merge results
+        run: |
+          mkdir -p jobs/results
+          python3 tools/collect.py \
+            --results-dir chunk-results \
+            --spec "${{ needs.plan.outputs.spec }}" \
+            --out "jobs/results/${{ needs.plan.outputs.job_id }}.json"
+      - name: Upload merged result (artifact)
+        uses: actions/upload-artifact@v4
+        with:
+          name: result-${{ needs.plan.outputs.job_id }}
+          path: jobs/results/${{ needs.plan.outputs.job_id }}.json
+          retention-days: 7
+      - name: Commit merged result back
+        run: |
+          git config user.name "fleet-batch"
+          git config user.email "fleet-batch@localhost"
+          git add "jobs/results/${{ needs.plan.outputs.job_id }}.json"
+          git commit -m "results: ${{ needs.plan.outputs.job_id }}" || echo "nothing to commit"
+          git push
