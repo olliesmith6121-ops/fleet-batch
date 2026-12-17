@@ -112,4 +112,9 @@ jobs:
           git config user.email "fleet-batch@localhost"
           git add "jobs/results/${{ needs.plan.outputs.job_id }}.json"
           git commit -m "results: ${{ needs.plan.outputs.job_id }}" || echo "nothing to commit"
-          git push
+          for i in 1 2 3 4 5; do
+          git push && exit 0
+          git pull --rebase origin main
+          done
+          echo "result push failed after 5 attempts"
+          exit 1
