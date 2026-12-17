@@ -1,1 +1,10 @@
-IyBqb2JzLwoKLSBgZXhhbXBsZXMvYCDigJQgd29ya2luZyBleGFtcGxlIHNwZWNzIG9uIHN5bnRoZXRpYyBkYXRhLiBTYWZlIHRvIHJ1biBhbnkKICB0aW1lOyB0aGV5IGRvdWJsZSBhcyB0aGUgdGllcidzIHNtb2tlIHRlc3QuCi0gYHBlbmRpbmcvYCDigJQgY29tbWl0IGEgc3BlYyBoZXJlIHRvIGRpc3BhdGNoIGl0LiBUaGUgcHVzaCBpcyB0aGUgZGlzcGF0Y2g6CiAgb25lIHNwZWMgZmlsZSwgb25lIHdvcmtmbG93IHJ1bi4gU3BlY3Mgc3RheSBoZXJlIGFmdGVyd2FyZHMgYXMgdGhlIGpvYgogIHJlY29yZCAodGhleSBjb250YWluIG5vIHNlY3JldHMgYW5kIG5vIHBlcnNvbmFsIGRhdGEg4oCUIHNlZSB0aGUgcmVwbwogIFJFQURNRSdzIHN0YW5kaW5nIHJ1bGVzKS4KLSBgcmVzdWx0cy9gIOKAlCBtZXJnZWQgcmVzdWx0cywgY29tbWl0dGVkIGJhY2sgYnkgdGhlIGNvbGxlY3Qgam9iIGFzCiAgYDxqb2JfaWQ+Lmpzb25gLiBUaGlzIGlzIHdoZXJlIHRoZSBmbGVldCByZWFkcyBvdXRjb21lcyBmcm9tLgo=
+# jobs/
+
+- `examples/` — working example specs on synthetic data. Safe to run any
+  time; they double as the tier's smoke test.
+- `pending/` — commit a spec here to dispatch it. The push is the dispatch:
+  one spec file, one workflow run. Specs stay here afterwards as the job
+  record (they contain no secrets and no personal data — see the repo
+  README's standing rules).
+- `results/` — merged results, committed back by the collect job as
+  `<job_id>.json`. This is where the fleet reads outcomes from.
