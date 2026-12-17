@@ -1,0 +1,153 @@
+{
+ "job_id": "example-photo-chunk",
+ "job_type": "photo_chunk",
+ "chunks": 4,
+ "params": {
+  "images": [
+   {
+    "name": "img-00",
+    "seed": 5000,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-01",
+    "seed": 5001,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-02",
+    "seed": 5002,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-03",
+    "seed": 5003,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-04",
+    "seed": 5004,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-05",
+    "seed": 5005,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-06",
+    "seed": 5006,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-07",
+    "seed": 5007,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-08",
+    "seed": 5008,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-09",
+    "seed": 5009,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-10",
+    "seed": 5010,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-11",
+    "seed": 5011,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-12",
+    "seed": 5012,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-13",
+    "seed": 5013,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-14",
+    "seed": 5014,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-15",
+    "seed": 5015,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-16",
+    "seed": 5016,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-17",
+    "seed": 5017,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-18",
+    "seed": 5018,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-19",
+    "seed": 5019,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-20",
+    "seed": 5020,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-21",
+    "seed": 5021,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-22",
+    "seed": 5022,
+    "width": 640,
+    "height": 480
+   },
+   {
+    "name": "img-23",
+    "seed": 5023,
+    "width": 640,
+    "height": 480
+   }
+  ]
+ }
+}
