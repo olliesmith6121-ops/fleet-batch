@@ -1,0 +1,420 @@
+{
+ "chunks_expected": 4,
+ "chunks_received": 4,
+ "complete": true,
+ "job_id": "example-photo-chunk",
+ "job_type": "photo_chunk",
+ "results": [
+  {
+   "chunk": 0,
+   "chunks": 4,
+   "items": [
+    {
+     "in_sha256": "5663846fbe2d77b1eb710bfd9037d92b6a38582477f077225ee59fb6f6b8eec2",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-00",
+     "ok": true,
+     "out_sha256": "ebb2fc6578d051a8234847edafb52330c25dc614c944f4573fb3182f68c46f41",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "d5fc1d9b118b1e8d181b462ecdc7ce54ce6f7799bc4317383f0038bd9124fb95",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-04",
+     "ok": true,
+     "out_sha256": "39afe35925e6ffa58abe26fead1ad427f5bd86f1f0a18baac426661955a1741d",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "77fb8a3636ac6b4314b49fc8a30c95d29580633ef393bfd8c368ab57b5994310",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-08",
+     "ok": true,
+     "out_sha256": "9992dacd84940889b1a12ab86347c26231f6494ac92c4e06078ec691ca15ed0a",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "6c4a962b14bec336d0ce471c944b88a351136f92eed8fad1a3b8140229443e62",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-12",
+     "ok": true,
+     "out_sha256": "7f32f7471abc7d8090eb4d5b2f2363e879ef2efa81dded4cf9c8aff5fbf10ce5",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "55b6a5945f12e1b9b96ddd82119e46f1ec457dd56b77b1481f60cadeeb4c6b40",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-16",
+     "ok": true,
+     "out_sha256": "cfd82b186e472ed1e44e5af1efd97f1b07ee9f6d69f3484c590030fa857c420f",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "8aad55c1270351f27df62f30c0617327e5ee447b8df21b8fa93ce6f200780ef6",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-20",
+     "ok": true,
+     "out_sha256": "b2ecdcf3cbe09feb79ae3bb86316c23e960243d6de6799a47e35b4b03cf761f8",
+     "out_size": [
+      320,
+      240
+     ]
+    }
+   ],
+   "job_id": "example-photo-chunk",
+   "job_type": "photo_chunk",
+   "runner": {
+    "node": "runnervm5g69j",
+    "python": "3.14.4"
+   },
+   "stats": {
+    "elapsed_s": 0.463,
+    "items_processed": 6
+   },
+   "status": "ok"
+  },
+  {
+   "chunk": 1,
+   "chunks": 4,
+   "items": [
+    {
+     "in_sha256": "04b5a7a33458525912e764cf7bb17f620a8e09fec20ebc7c15d613873197ccde",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-01",
+     "ok": true,
+     "out_sha256": "07c0aa16f18cb0bd21dfd7742a8e84623b8ec177bd7ca04258bb47bd19beeb0e",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "c72dc0fc49fa76975f886c62713c0f641229651f3d20b30213fe0217e8f87834",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-05",
+     "ok": true,
+     "out_sha256": "89b5d0a4ded17aebffc86d23a453c52589e87e7d9aa90195de9dda3c950bd3da",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "29593a662a6618a01c5e1c5857c9f4d22b95177f3a7223b1e5eadb223c1d6b00",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-09",
+     "ok": true,
+     "out_sha256": "15711ce9122076d462b87afaff2fe4300961dba1105a393664a92b082133a1d4",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "9174ca6d2d5fbbc9a33ae25ae990d241b4ca819037b941d7d959a52ce3ebe401",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-13",
+     "ok": true,
+     "out_sha256": "69bc18ce3c55e0e0381c2a77184b77733f0af90bba750be271dcdd6516f98ab6",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "01a785f8e11ab3338fa6974234a4a8b17698bddd9badf681c8df603288df1895",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-17",
+     "ok": true,
+     "out_sha256": "d1f2f5c7efc23a6354da7f05b4da59c56a83c00d1b9f1e3d1a93d301f3144a03",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "0ce1ecb222e9274a109e05c4027a6ccd3116dda02842d5fe22da2a1de0f0b22c",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-21",
+     "ok": true,
+     "out_sha256": "a42449cd3af84a126388c3bc3a1e76e3b39db3e3671066fbd67b9ab8b0189e38",
+     "out_size": [
+      320,
+      240
+     ]
+    }
+   ],
+   "job_id": "example-photo-chunk",
+   "job_type": "photo_chunk",
+   "runner": {
+    "node": "ip-10-0-130-154",
+    "python": "3.14.4"
+   },
+   "stats": {
+    "elapsed_s": 0.286,
+    "items_processed": 6
+   },
+   "status": "ok"
+  },
+  {
+   "chunk": 2,
+   "chunks": 4,
+   "items": [
+    {
+     "in_sha256": "83e3e9d10757051f0988e58ec2d37edfb3139cd3d369e50ae20ab7b27452909e",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-02",
+     "ok": true,
+     "out_sha256": "e7c69b8d7279aee00cdf57ccba45906cf2dd4f6c25d99df2ded5689dc66544f3",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "347397bbd3425fac11e4d7c9b716431083da5fcf58a3e28cef25d79afd490bbb",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-06",
+     "ok": true,
+     "out_sha256": "8b5bccbaddc7ff4dd6a632d6d2547e8565f2a33b7fc5cdb9c27d2d03a96bb7fd",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "6d4da3628625d972d9ed029ebb213bfe2c13c72c39057c310f30fdc34b6d16d3",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-10",
+     "ok": true,
+     "out_sha256": "237372ec52f2b4bc2ac68eeec09d0c3638675a5eea2a8d4b206d37407f1ccb67",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "6b2afd0f614d7e5ff410fb21ae2db31c4e2582b2849970981288b7d097fc97eb",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-14",
+     "ok": true,
+     "out_sha256": "cb7348a6256892a88249d673e9e1decbd418d8e3f16bd4c673f7b0dbaf3d28ec",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "1f3ccd3d0b0c9f333e359a3b6463c5be381461e0822353f93c315eaee2a7d58c",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-18",
+     "ok": true,
+     "out_sha256": "75617290e2a325a76f164935113ce2c8ad4cc85cf774b11950bbc16045a1e96d",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "5d0cf57eb4c90998cbbab628d89dde6e429cfb8ea4d80f475f016796381a32c8",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-22",
+     "ok": true,
+     "out_sha256": "c35adce60908e52ffc1179d438cac48dd40f1100e6ae2322c06dc555ab8ae01d",
+     "out_size": [
+      320,
+      240
+     ]
+    }
+   ],
+   "job_id": "example-photo-chunk",
+   "job_type": "photo_chunk",
+   "runner": {
+    "node": "runnervm5g69j",
+    "python": "3.14.4"
+   },
+   "stats": {
+    "elapsed_s": 0.364,
+    "items_processed": 6
+   },
+   "status": "ok"
+  },
+  {
+   "chunk": 3,
+   "chunks": 4,
+   "items": [
+    {
+     "in_sha256": "2698b1605d6b2b13f4214ab17287d6e6456cc90d605c54a5ae82ee33252c4ae5",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-03",
+     "ok": true,
+     "out_sha256": "69c2f37defabe18f791f92ea8eea1019541ad7b9f0f98079e619a0dab2ab36e4",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "eb20a6ef1836f0a41d6aa68d78ec16259df718f51b9c0a0b6c705c1de1a8e441",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-07",
+     "ok": true,
+     "out_sha256": "979eae6d014c513d71b71a96759c461274e17f87636ffc34645a7bb1a143bdb2",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "3bcb8f388f7a6e22202805ca8adec56942d2e268398cda099fdfa97d525ef294",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-11",
+     "ok": true,
+     "out_sha256": "cf671969c33d6b43b7f61f371fbf7773a05653604e106e01874fb238a4ecaf00",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "c5a43e0de90116583ceeb8c7b4c411788b37fca8d7f5d08fcca393d92b74d183",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-15",
+     "ok": true,
+     "out_sha256": "55b34ed9ef0ffe3f11399b63380cb7fc5a9d9fb8504cd5ce9935733fda817d70",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "2a82c38d17c2ac8736f2f53a137e349020335a4bff8b73ffe6d223a575ace408",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-19",
+     "ok": true,
+     "out_sha256": "80d621d7d4849a3730ae44810edb919ed8d0b83291dcb4570512d4d71c08b3cf",
+     "out_size": [
+      320,
+      240
+     ]
+    },
+    {
+     "in_sha256": "7c3fce92d6964fda633f2cd1ef0969ed37ccb2d27528fe0065470ce9f091144f",
+     "in_size": [
+      640,
+      480
+     ],
+     "name": "img-23",
+     "ok": true,
+     "out_sha256": "2020777b04df76ad3358a6e4e89ecb1053c251701f6b1c2b7dd9263a307ec7bb",
+     "out_size": [
+      320,
+      240
+     ]
+    }
+   ],
+   "job_id": "example-photo-chunk",
+   "job_type": "photo_chunk",
+   "runner": {
+    "node": "runnervm5g69j",
+    "python": "3.14.4"
+   },
+   "stats": {
+    "elapsed_s": 0.482,
+    "items_processed": 6
+   },
+   "status": "ok"
+  }
+ ],
+ "status": "ok",
+ "summary": {
+  "cpu_s_max": 0.482,
+  "cpu_s_sum": 1.595,
+  "items_ok": 24,
+  "items_total": 24
+ }
+}
