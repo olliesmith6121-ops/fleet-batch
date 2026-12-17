@@ -1,1 +1,128 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJGbGVldCBiYXRjaCB3b3JrZXI6IHJ1biBvbmUgY2h1bmsgb2YgYSBqb2Igc3BlYyBhbmQgd3JpdGUgYSBKU09OIHJlc3VsdC4KCkNvbnRyYWN0IChzZWUgUkVBRE1FLm1kKToKICBzcGVjICA6IHsiam9iX2lkIjogc3RyLCAiam9iX3R5cGUiOiBzdHIsICJjaHVua3MiOiBpbnQsICJwYXJhbXMiOiB7Li4ufX0KICBjaHVuayA6IHRoaXMgcHJvY2VzcyBoYW5kbGVzIGl0ZW1zIHdoZXJlIGluZGV4ICUgY2h1bmtzID09IGNodW5rX2luZGV4CiAgcmVzdWx0OiB7ImpvYl9pZCIsICJqb2JfdHlwZSIsICJjaHVuayIsICJjaHVua3MiLCAic3RhdHVzIiwKICAgICAgICAgICAiaXRlbXMiOiBbLi4uXSwgInN0YXRzIjogey4uLn0sICJydW5uZXIiOiB7Li4ufX0KCkpvYiB0eXBlczoKICBzaGEyNTZfdmVyaWZ5IC0gcGFyYW1zLmVudHJpZXM6IFt7bmFtZSwgc2VlZCwgc2l6ZSwgZXhwZWN0ZWRfc2hhMjU2fV0KICAgICAgICAgICAgICAgICAgcmVnZW5lcmF0ZXMgZWFjaCBkZXRlcm1pbmlzdGljIGJsb2IgYW5kIGNoZWNrcyBpdHMgaGFzaC4KICBwaG90b19jaHVuayAgIC0gcGFyYW1zLmltYWdlczogW3tuYW1lLCBzZWVkLCB3aWR0aCwgaGVpZ2h0fV0KICAgICAgICAgICAgICAgICAgZ2VuZXJhdGVzIGVhY2ggc3ludGhldGljIGltYWdlLCBoYWxmLXNpemUgcmVzaXplcyBpdAogICAgICAgICAgICAgICAgICAobmVhcmVzdCBuZWlnaGJvdXIpIGFuZCBoYXNoZXMgaW5wdXQgYW5kIG91dHB1dC4KICAgICAgICAgICAgICAgICAgQSBzdHViIHNoYXBlZCBsaWtlIGEgcmVhbCBwaG90by1jaHVuayBqb2I6IHNhbWUgZmFuLW91dCwKICAgICAgICAgICAgICAgICAgc2FtZSByZXN1bHQgc2hhcGUsIHN5bnRoZXRpYyBkYXRhIG9ubHkuCiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IHBsYXRmb3JtCmltcG9ydCBzeXMKaW1wb3J0IHRpbWUKCnN5cy5wYXRoLmluc2VydCgwLCBfX2ZpbGVfXy5yc3BsaXQoIi8iLCAyKVswXSkKZnJvbSB3b3JrZXIuam9iZ2VuIGltcG9ydCBibG9iX2ZvciwgaW1hZ2VfYnl0ZXMgICMgbm9xYTogRTQwMgoKCmRlZiBzaGEyNTZfaGV4KGRhdGE6IGJ5dGVzKSAtPiBzdHI6CiAgICByZXR1cm4gaGFzaGxpYi5zaGEyNTYoZGF0YSkuaGV4ZGlnZXN0KCkKCgpkZWYgZG9fc2hhMjU2X3ZlcmlmeShlbnRyaWVzKToKICAgIGl0ZW1zID0gW10KICAgIGZvciBlIGluIGVudHJpZXM6CiAgICAgICAgZGlnZXN0ID0gc2hhMjU2X2hleChibG9iX2ZvcihpbnQoZVsic2VlZCJdKSwgaW50KGVbInNpemUiXSkpKQogICAgICAgIGl0ZW1zLmFwcGVuZCh7CiAgICAgICAgICAgICJuYW1lIjogZVsibmFtZSJdLAogICAgICAgICAgICAib2siOiBkaWdlc3QgPT0gZVsiZXhwZWN0ZWRfc2hhMjU2Il0sCiAgICAgICAgICAgICJzaGEyNTYiOiBkaWdlc3QsCiAgICAgICAgfSkKICAgIHJldHVybiBpdGVtcwoKCmRlZiBkb3duc2NhbGVfaGFsZihyZ2I6IGJ5dGVzLCB3aWR0aDogaW50LCBoZWlnaHQ6IGludCkgLT4gYnl0ZXM6CiAgICAiIiJOZWFyZXN0LW5laWdoYm91ciBoYWxmLXNpemUgcmVzaXplIG9mIGEgcmF3IFJHQiBidWZmZXIuIiIiCiAgICB3MiwgaDIgPSB3aWR0aCAvLyAyLCBoZWlnaHQgLy8gMgogICAgb3V0ID0gYnl0ZWFycmF5KHcyICogaDIgKiAzKQogICAgZm9yIHkgaW4gcmFuZ2UoaDIpOgogICAgICAgIHNyY19yb3cgPSAoMiAqIHkpICogd2lkdGggKiAzCiAgICAgICAgZHN0X3JvdyA9IHkgKiB3MiAqIDMKICAgICAgICBmb3IgeCBpbiByYW5nZSh3Mik6CiAgICAgICAgICAgIHMgPSBzcmNfcm93ICsgKDIgKiB4KSAqIDMKICAgICAgICAgICAgZCA9IGRzdF9yb3cgKyB4ICogMwogICAgICAgICAgICBvdXRbZDpkICsgM10gPSByZ2JbczpzICsgM10KICAgIHJldHVybiBieXRlcyhvdXQpCgoKZGVmIGRvX3Bob3RvX2NodW5rKGltYWdlcyk6CiAgICBpdGVtcyA9IFtdCiAgICBmb3IgaW0gaW4gaW1hZ2VzOgogICAgICAgIHcsIGggPSBpbnQoaW1bIndpZHRoIl0pLCBpbnQoaW1bImhlaWdodCJdKQogICAgICAgIHJhdyA9IGltYWdlX2J5dGVzKGludChpbVsic2VlZCJdKSwgdywgaCkKICAgICAgICBzbWFsbCA9IGRvd25zY2FsZV9oYWxmKHJhdywgdywgaCkKICAgICAgICBpdGVtcy5hcHBlbmQoewogICAgICAgICAgICAibmFtZSI6IGltWyJuYW1lIl0sCiAgICAgICAgICAgICJvayI6IFRydWUsCiAgICAgICAgICAgICJpbl9zaXplIjogW3csIGhdLAogICAgICAgICAgICAiaW5fc2hhMjU2Ijogc2hhMjU2X2hleChyYXcpLAogICAgICAgICAgICAib3V0X3NpemUiOiBbdyAvLyAyLCBoIC8vIDJdLAogICAgICAgICAgICAib3V0X3NoYTI1NiI6IHNoYTI1Nl9oZXgoc21hbGwpLAogICAgICAgIH0pCiAgICByZXR1cm4gaXRlbXMKCgpKT0JfVFlQRVMgPSB7CiAgICAic2hhMjU2X3ZlcmlmeSI6ICgiZW50cmllcyIsIGRvX3NoYTI1Nl92ZXJpZnkpLAogICAgInBob3RvX2NodW5rIjogKCJpbWFnZXMiLCBkb19waG90b19jaHVuayksCn0KCgpkZWYgbWFpbigpOgogICAgYXAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tc3BlYyIsIHJlcXVpcmVkPVRydWUpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tY2h1bmsiLCB0eXBlPWludCwgcmVxdWlyZWQ9VHJ1ZSkKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1vdXQiLCByZXF1aXJlZD1UcnVlKQogICAgYXJncyA9IGFwLnBhcnNlX2FyZ3MoKQoKICAgIHdpdGggb3BlbihhcmdzLnNwZWMpIGFzIGY6CiAgICAgICAgc3BlYyA9IGpzb24ubG9hZChmKQoKICAgIGpvYl90eXBlID0gc3BlY1siam9iX3R5cGUiXQogICAgaWYgam9iX3R5cGUgbm90IGluIEpPQl9UWVBFUzoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYidW5rbm93biBqb2JfdHlwZToge2pvYl90eXBlfSIpCiAgICBwYXJhbV9rZXksIGhhbmRsZXIgPSBKT0JfVFlQRVNbam9iX3R5cGVdCgogICAgY2h1bmtzID0gaW50KHNwZWNbImNodW5rcyJdKQogICAgaWYgbm90ICgxIDw9IGNodW5rcyA8PSAyMCk6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChmImNodW5rcyBtdXN0IGJlIDEuLjIwLCBnb3Qge2NodW5rc30iKQogICAgaWYgbm90ICgwIDw9IGFyZ3MuY2h1bmsgPCBjaHVua3MpOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZiJjaHVuayB7YXJncy5jaHVua30gb3V0IG9mIHJhbmdlIGZvciB7Y2h1bmtzfSBjaHVua3MiKQoKICAgIGFsbF9pdGVtcyA9IHNwZWNbInBhcmFtcyJdW3BhcmFtX2tleV0KICAgIG1pbmUgPSBbaXQgZm9yIGksIGl0IGluIGVudW1lcmF0ZShhbGxfaXRlbXMpIGlmIGkgJSBjaHVua3MgPT0gYXJncy5jaHVua10KCiAgICB0MCA9IHRpbWUudGltZSgpCiAgICByZXN1bHRzID0gaGFuZGxlcihtaW5lKQogICAgZWxhcHNlZCA9IHJvdW5kKHRpbWUudGltZSgpIC0gdDAsIDMpCgogICAgc3RhdHVzID0gIm9rIiBpZiBhbGwoclsib2siXSBmb3IgciBpbiByZXN1bHRzKSBlbHNlICJmYWlsZWQiCiAgICByZXN1bHQgPSB7CiAgICAgICAgImpvYl9pZCI6IHNwZWNbImpvYl9pZCJdLAogICAgICAgICJqb2JfdHlwZSI6IGpvYl90eXBlLAogICAgICAgICJjaHVuayI6IGFyZ3MuY2h1bmssCiAgICAgICAgImNodW5rcyI6IGNodW5rcywKICAgICAgICAic3RhdHVzIjogc3RhdHVzLAogICAgICAgICJpdGVtcyI6IHJlc3VsdHMsCiAgICAgICAgInN0YXRzIjogeyJpdGVtc19wcm9jZXNzZWQiOiBsZW4ocmVzdWx0cyksICJlbGFwc2VkX3MiOiBlbGFwc2VkfSwKICAgICAgICAicnVubmVyIjogeyJub2RlIjogcGxhdGZvcm0ubm9kZSgpLCAicHl0aG9uIjogcGxhdGZvcm0ucHl0aG9uX3ZlcnNpb24oKX0sCiAgICB9CiAgICB3aXRoIG9wZW4oYXJncy5vdXQsICJ3IikgYXMgZjoKICAgICAgICBqc29uLmR1bXAocmVzdWx0LCBmLCBpbmRlbnQ9MSwgc29ydF9rZXlzPVRydWUpCiAgICBwcmludChmImNodW5rIHthcmdzLmNodW5rfS97Y2h1bmtzfToge2xlbihyZXN1bHRzKX0gaXRlbXMsIHN0YXR1cz17c3RhdHVzfSwge2VsYXBzZWR9cyIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Fleet batch worker: run one chunk of a job spec and write a JSON result.
+
+Contract (see README.md):
+  spec  : {"job_id": str, "job_type": str, "chunks": int, "params": {...}}
+  chunk : this process handles items where index % chunks == chunk_index
+  result: {"job_id", "job_type", "chunk", "chunks", "status",
+           "items": [...], "stats": {...}, "runner": {...}}
+
+Job types:
+  sha256_verify - params.entries: [{name, seed, size, expected_sha256}]
+                  regenerates each deterministic blob and checks its hash.
+  photo_chunk   - params.images: [{name, seed, width, height}]
+                  generates each synthetic image, half-size resizes it
+                  (nearest neighbour) and hashes input and output.
+                  A stub shaped like a real photo-chunk job: same fan-out,
+                  same result shape, synthetic data only.
+"""
+import argparse
+import hashlib
+import json
+import platform
+import sys
+import time
+
+sys.path.insert(0, __file__.rsplit("/", 2)[0])
+from worker.jobgen import blob_for, image_bytes  # noqa: E402
+
+
+def sha256_hex(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def do_sha256_verify(entries):
+    items = []
+    for e in entries:
+        digest = sha256_hex(blob_for(int(e["seed"]), int(e["size"])))
+        items.append({
+            "name": e["name"],
+            "ok": digest == e["expected_sha256"],
+            "sha256": digest,
+        })
+    return items
+
+
+def downscale_half(rgb: bytes, width: int, height: int) -> bytes:
+    """Nearest-neighbour half-size resize of a raw RGB buffer."""
+    w2, h2 = width // 2, height // 2
+    out = bytearray(w2 * h2 * 3)
+    for y in range(h2):
+        src_row = (2 * y) * width * 3
+        dst_row = y * w2 * 3
+        for x in range(w2):
+            s = src_row + (2 * x) * 3
+            d = dst_row + x * 3
+            out[d:d + 3] = rgb[s:s + 3]
+    return bytes(out)
+
+
+def do_photo_chunk(images):
+    items = []
+    for im in images:
+        w, h = int(im["width"]), int(im["height"])
+        raw = image_bytes(int(im["seed"]), w, h)
+        small = downscale_half(raw, w, h)
+        items.append({
+            "name": im["name"],
+            "ok": True,
+            "in_size": [w, h],
+            "in_sha256": sha256_hex(raw),
+            "out_size": [w // 2, h // 2],
+            "out_sha256": sha256_hex(small),
+        })
+    return items
+
+
+JOB_TYPES = {
+    "sha256_verify": ("entries", do_sha256_verify),
+    "photo_chunk": ("images", do_photo_chunk),
+}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--spec", required=True)
+    ap.add_argument("--chunk", type=int, required=True)
+    ap.add_argument("--out", required=True)
+    args = ap.parse_args()
+
+    with open(args.spec) as f:
+        spec = json.load(f)
+
+    job_type = spec["job_type"]
+    if job_type not in JOB_TYPES:
+        raise SystemExit(f"unknown job_type: {job_type}")
+    param_key, handler = JOB_TYPES[job_type]
+
+    chunks = int(spec["chunks"])
+    if not (1 <= chunks <= 20):
+        raise SystemExit(f"chunks must be 1..20, got {chunks}")
+    if not (0 <= args.chunk < chunks):
+        raise SystemExit(f"chunk {args.chunk} out of range for {chunks} chunks")
+
+    all_items = spec["params"][param_key]
+    mine = [it for i, it in enumerate(all_items) if i % chunks == args.chunk]
+
+    t0 = time.time()
+    results = handler(mine)
+    elapsed = round(time.time() - t0, 3)
+
+    status = "ok" if all(r["ok"] for r in results) else "failed"
+    result = {
+        "job_id": spec["job_id"],
+        "job_type": job_type,
+        "chunk": args.chunk,
+        "chunks": chunks,
+        "status": status,
+        "items": results,
+        "stats": {"items_processed": len(results), "elapsed_s": elapsed},
+        "runner": {"node": platform.node(), "python": platform.python_version()},
+    }
+    with open(args.out, "w") as f:
+        json.dump(result, f, indent=1, sort_keys=True)
+    print(f"chunk {args.chunk}/{chunks}: {len(results)} items, status={status}, {elapsed}s")
+
+
+if __name__ == "__main__":
+    main()
