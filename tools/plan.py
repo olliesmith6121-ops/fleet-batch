@@ -1,1 +1,65 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJQbGFuIHN0ZXAgZm9yIHRoZSBiYXRjaCB3b3JrZmxvdzogcmVzb2x2ZSB0aGUgam9iIHNwZWMsIHZhbGlkYXRlIGl0IGFuZAplbWl0IHRoZSBjaHVuayBtYXRyaXggZm9yIHRoZSBmYW4tb3V0LgoKU3BlYyByZXNvbHV0aW9uOgogIC0gd29ya2Zsb3dfZGlzcGF0Y2g6ICRTUEVDX0lOUFVUIChhIHJlcG8gcGF0aCkgd2lucy4KICAtIHB1c2g6IHRoZSBuZXdlc3Qgam9icy9wZW5kaW5nLyouanNvbiBhZGRlZCBvciBtb2RpZmllZCBpbiB0aGUgcHVzaAogICAgZXZlbnQgcGF5bG9hZCAoJEdJVEhVQl9FVkVOVF9QQVRIKSB3aW5zLgoKT3V0cHV0cyAodG8gJEdJVEhVQl9PVVRQVVQpOiBqb2JfaWQsIGpvYl90eXBlLCBjaHVua3MsIHNwZWMsIG1hdHJpeC4KIiIiCmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgcmUKaW1wb3J0IHN5cwoKS05PV05fVFlQRVMgPSB7InNoYTI1Nl92ZXJpZnkiLCAicGhvdG9fY2h1bmsifQoKCmRlZiByZXNvbHZlX3NwZWMoKToKICAgIHNwZWNfaW5wdXQgPSBvcy5lbnZpcm9uLmdldCgiU1BFQ19JTlBVVCIsICIiKS5zdHJpcCgpCiAgICBpZiBzcGVjX2lucHV0OgogICAgICAgIHJldHVybiBzcGVjX2lucHV0CiAgICBldmVudF9wYXRoID0gb3MuZW52aXJvbi5nZXQoIkdJVEhVQl9FVkVOVF9QQVRIIiwgIiIpCiAgICBpZiBldmVudF9wYXRoIGFuZCBvcy5wYXRoLmV4aXN0cyhldmVudF9wYXRoKToKICAgICAgICB3aXRoIG9wZW4oZXZlbnRfcGF0aCkgYXMgZjoKICAgICAgICAgICAgZXZlbnQgPSBqc29uLmxvYWQoZikKICAgICAgICBjYW5kaWRhdGVzID0gW10KICAgICAgICBmb3IgY29tbWl0IGluIGV2ZW50LmdldCgiY29tbWl0cyIsIFtdKToKICAgICAgICAgICAgZm9yIHBhdGggaW4gY29tbWl0LmdldCgiYWRkZWQiLCBbXSkgKyBjb21taXQuZ2V0KCJtb2RpZmllZCIsIFtdKToKICAgICAgICAgICAgICAgIGlmIHBhdGguc3RhcnRzd2l0aCgiam9icy9wZW5kaW5nLyIpIGFuZCBwYXRoLmVuZHN3aXRoKCIuanNvbiIpOgogICAgICAgICAgICAgICAgICAgIGNhbmRpZGF0ZXMuYXBwZW5kKHBhdGgpCiAgICAgICAgaWYgY2FuZGlkYXRlczoKICAgICAgICAgICAgcmV0dXJuIGNhbmRpZGF0ZXNbLTFdCiAgICByYWlzZSBTeXN0ZW1FeGl0KCJjb3VsZCBub3QgcmVzb2x2ZSBhIGpvYiBzcGVjIGZvciB0aGlzIGV2ZW50IikKCgpkZWYgbWFpbigpOgogICAgc3BlY19wYXRoID0gcmVzb2x2ZV9zcGVjKCkKICAgIHdpdGggb3BlbihzcGVjX3BhdGgpIGFzIGY6CiAgICAgICAgc3BlYyA9IGpzb24ubG9hZChmKQoKICAgIGpvYl9pZCA9IHNwZWNbImpvYl9pZCJdCiAgICBpZiBub3QgcmUuZnVsbG1hdGNoKHIiW0EtWmEtejAtOS5fLV0rIiwgam9iX2lkKToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYiam9iX2lkIGlzIG5vdCBzbHVnLXNhZmU6IHtqb2JfaWQhcn0iKQogICAgam9iX3R5cGUgPSBzcGVjWyJqb2JfdHlwZSJdCiAgICBpZiBqb2JfdHlwZSBub3QgaW4gS05PV05fVFlQRVM6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChmInVua25vd24gam9iX3R5cGU6IHtqb2JfdHlwZX0iKQogICAgY2h1bmtzID0gaW50KHNwZWNbImNodW5rcyJdKQogICAgaWYgbm90ICgxIDw9IGNodW5rcyA8PSAyMCk6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChmImNodW5rcyBtdXN0IGJlIDEuLjIwLCBnb3Qge2NodW5rc30iKQoKICAgIG1hdHJpeCA9IGpzb24uZHVtcHMoeyJjaHVuayI6IGxpc3QocmFuZ2UoY2h1bmtzKSl9KQogICAgb3V0ID0gb3MuZW52aXJvblsiR0lUSFVCX09VVFBVVCJdCiAgICB3aXRoIG9wZW4ob3V0LCAiYSIpIGFzIGY6CiAgICAgICAgZi53cml0ZShmImpvYl9pZD17am9iX2lkfVxuIikKICAgICAgICBmLndyaXRlKGYiam9iX3R5cGU9e2pvYl90eXBlfVxuIikKICAgICAgICBmLndyaXRlKGYiY2h1bmtzPXtjaHVua3N9XG4iKQogICAgICAgIGYud3JpdGUoZiJzcGVjPXtzcGVjX3BhdGh9XG4iKQogICAgICAgIGYud3JpdGUoZiJtYXRyaXg9e21hdHJpeH1cbiIpCiAgICBwcmludChmInBsYW5uZWQge2pvYl9pZH0gKHtqb2JfdHlwZX0pIGluIHtjaHVua3N9IGNodW5rcyBmcm9tIHtzcGVjX3BhdGh9IikKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Plan step for the batch workflow: resolve the job spec, validate it and
+emit the chunk matrix for the fan-out.
+
+Spec resolution:
+  - workflow_dispatch: $SPEC_INPUT (a repo path) wins.
+  - push: the newest jobs/pending/*.json added or modified in the push
+    event payload ($GITHUB_EVENT_PATH) wins.
+
+Outputs (to $GITHUB_OUTPUT): job_id, job_type, chunks, spec, matrix.
+"""
+import json
+import os
+import re
+import sys
+
+KNOWN_TYPES = {"sha256_verify", "photo_chunk"}
+
+
+def resolve_spec():
+    spec_input = os.environ.get("SPEC_INPUT", "").strip()
+    if spec_input:
+        return spec_input
+    event_path = os.environ.get("GITHUB_EVENT_PATH", "")
+    if event_path and os.path.exists(event_path):
+        with open(event_path) as f:
+            event = json.load(f)
+        candidates = []
+        for commit in event.get("commits", []):
+            for path in commit.get("added", []) + commit.get("modified", []):
+                if path.startswith("jobs/pending/") and path.endswith(".json"):
+                    candidates.append(path)
+        if candidates:
+            return candidates[-1]
+    raise SystemExit("could not resolve a job spec for this event")
+
+
+def main():
+    spec_path = resolve_spec()
+    with open(spec_path) as f:
+        spec = json.load(f)
+
+    job_id = spec["job_id"]
+    if not re.fullmatch(r"[A-Za-z0-9._-]+", job_id):
+        raise SystemExit(f"job_id is not slug-safe: {job_id!r}")
+    job_type = spec["job_type"]
+    if job_type not in KNOWN_TYPES:
+        raise SystemExit(f"unknown job_type: {job_type}")
+    chunks = int(spec["chunks"])
+    if not (1 <= chunks <= 20):
+        raise SystemExit(f"chunks must be 1..20, got {chunks}")
+
+    matrix = json.dumps({"chunk": list(range(chunks))})
+    out = os.environ["GITHUB_OUTPUT"]
+    with open(out, "a") as f:
+        f.write(f"job_id={job_id}\n")
+        f.write(f"job_type={job_type}\n")
+        f.write(f"chunks={chunks}\n")
+        f.write(f"spec={spec_path}\n")
+        f.write(f"matrix={matrix}\n")
+    print(f"planned {job_id} ({job_type}) in {chunks} chunks from {spec_path}")
+
+
+if __name__ == "__main__":
+    main()
