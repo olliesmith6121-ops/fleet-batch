@@ -1,1 +1,74 @@
-IyBmbGVldC1iYXRjaAoKVGhlIGZsZWV0J3MgcGFyYWxsZWwgYmF0Y2ggdGllcjogR2l0SHViIEFjdGlvbnMgcnVubmVycyB1c2VkIGFzIGRpc3Bvc2FibGUKQ1BVIHdvcmtlcnMgZm9yIGJhdGNoLXNoYXBlZCBqb2JzIChoYXNoL3ZlcmlmaWNhdGlvbiBzd2VlcHMsIHBob3RvLWJhdGNoCmNodW5rcywgdGVzdCBiYXR0ZXJpZXMsIHNlbGYtcGxheSBzaW11bGF0aW9ucykuCgpBIGpvYiBpcyBvbmUgSlNPTiBzcGVjLiBUaGUgd29ya2Zsb3cgZmFucyBpdCBvdXQgYWNyb3NzIHVwIHRvIDIwIHBhcmFsbGVsCnJ1bm5lcnMsIGVhY2ggcnVubmVyIHByb2Nlc3NlcyBvbmUgY2h1bmsgYW5kIHB1c2hlcyBpdHMgcmVzdWx0IG91dCBkdXJpbmcKdGhlIHJ1biwgYW5kIGEgY29sbGVjdCBzdGVwIG1lcmdlcyB0aGUgY2h1bmsgcmVzdWx0cyBpbnRvIGEgc2luZ2xlIEpTT04KZG9jdW1lbnQgY29tbWl0dGVkIGJhY2sgdG8gYGpvYnMvcmVzdWx0cy88am9iX2lkPi5qc29uYC4KCiMjIFN0YW5kaW5nIHJ1bGVzIChub24tbmVnb3RpYWJsZSkKCi0gKipQdWJsaWMgY29kZSBvbmx5LioqIFRoaXMgcmVwb3NpdG9yeSBpcyBwdWJsaWMuIEFueXRoaW5nIGluIGl0IGlzCiAgd29ybGQtcmVhZGFibGUsIGZvcmV2ZXIuCi0gKipObyBzZWNyZXRzLCBldmVyLioqIE5vIGNyZWRlbnRpYWxzLCB0b2tlbnMgb3Iga2V5cyBpbiBjb2RlLCBzcGVjcywKICByZXN1bHRzIG9yIGNvbW1pdCBoaXN0b3J5LiBPcHRpb25hbCBpbnRlZ3JhdGlvbnMgKFIyKSBhcmUgd2lyZWQgb25seQogIHRocm91Z2ggcmVwb3NpdG9yeSBzZWNyZXRzIHBsYWNlZCBieSB0aGUgb3duZXIuCi0gKipObyBwZXJzb25hbCBkYXRhLioqIEpvYiBzcGVjcyBhbmQgcmVzdWx0cyBjYXJyeSBzeW50aGV0aWMgb3IKICBub24tcGVyc29uYWwgZGF0YSBvbmx5LiBSZWFsIHBlcnNvbmFsIHdvcmtsb2FkcyBzdGF5IG9uIGZsZWV0IGhhcmR3YXJlLgotICoqQmF0Y2gtc2hhcGVkIHdvcmsgb25seS4qKiBBIGpvYiBzcGlucyB1cCwgcnVucywgYW5kIGRpZXMuIE5ldmVyIHVzZQogIHRoaXMgYXMgYSBkaXNndWlzZWQgYWx3YXlzLW9uIHNlcnZlciwgdHVubmVsLCBvciBtaW5lciDigJQgdGhhdCBicmVha3MKICBHaXRIdWIncyB0ZXJtcyBhbmQgdGhpcyB0aWVyJ3MgcmVhc29uIHRvIGV4aXN0LgotICoqUmVzdWx0cyBhcmUgdGVtcG9yYXJ5LioqIEFydGlmYWN0cyBleHBpcmUgYWZ0ZXIgNyBkYXlzOyB0aGUgbWVyZ2VkCiAgcmVzdWx0IEpTT04gY29tbWl0dGVkIHRvIGBqb2JzL3Jlc3VsdHMvYCBpcyB0aGUgZHVyYWJsZSBjb3B5LCBhbmQgaXQgaXMKICBzbWFsbCBieSBkZXNpZ24uCi0gKirCozAuKiogUHVibGljLXJlcG8gc3RhbmRhcmQgcnVubmVycyBhcmUgZnJlZSB1bmRlciBHaXRIdWIncyBwdWJsaXNoZWQKICB0ZXJtcy4gSWYgdGhhdCBldmVyIGNoYW5nZXMsIHRoaXMgdGllciBzdG9wcyByYXRoZXIgdGhhbiBiaWxscy4KCiMjIFRoZSB3b3JrZXIgY29udHJhY3QKCkpvYiBzcGVjIChKU09OKToKCmBgYGpzb24KewogICJqb2JfaWQiOiAiMjAyNjEyMTQtZXhhbXBsZSIsCiAgImpvYl90eXBlIjogInNoYTI1Nl92ZXJpZnkiLAogICJjaHVua3MiOiA0LAogICJwYXJhbXMiOiB7ICIuLi4iOiAiam9iLXR5cGUgc3BlY2lmaWMiIH0KfQpgYGAKCi0gYGpvYl9pZGAg4oCUIHNsdWctc2FmZSB1bmlxdWUgaWQ7IHJlc3VsdHMgbGFuZCBhdCBgam9icy9yZXN1bHRzLzxqb2JfaWQ+Lmpzb25gLgotIGBqb2JfdHlwZWAg4oCUIGBzaGEyNTZfdmVyaWZ5YCBvciBgcGhvdG9fY2h1bmtgIChzZWUgYHdvcmtlci9ydW5fam9iLnB5YCkuCi0gYGNodW5rc2Ag4oCUIDEuLjIwLiBDaHVuayAqaSogcHJvY2Vzc2VzIGl0ZW1zIHdoZXJlIGBpbmRleCAlIGNodW5rcyA9PSBpYC4KLSBgcGFyYW1zYCDigJQgZm9yIGBzaGEyNTZfdmVyaWZ5YDogYGVudHJpZXM6IFt7bmFtZSwgc2VlZCwgc2l6ZSwgZXhwZWN0ZWRfc2hhMjU2fV1gOwogIGZvciBgcGhvdG9fY2h1bmtgOiBgaW1hZ2VzOiBbe25hbWUsIHNlZWQsIHdpZHRoLCBoZWlnaHR9XWAuCgpDaHVuayByZXN1bHQgKG9uZSBwZXIgcnVubmVyKSBhbmQgbWVyZ2VkIHJlc3VsdCAob25lIHBlciBqb2IpIGFyZSBKU09OIGluCnRoZSBmbGVldCdzIHN0cnVjdHVyZWQgYWdlbnQtY29tbXMgZm9ybWF0IOKAlCBzZWUgYHRvb2xzL2NvbGxlY3QucHlgIGZvciB0aGUKbWVyZ2VkIHNoYXBlLgoKIyMgSG93IHRvIGRpc3BhdGNoIGEgam9iCgoxLiAqKlB1c2ggZGlzcGF0Y2ggKGhvdyBNYWVzdHJvIGRvZXMgaXQpOioqIGNvbW1pdCBhIHNwZWMgZmlsZSB0bwogICBgam9icy9wZW5kaW5nLzxqb2JfaWQ+Lmpzb25gLiBUaGUgcHVzaCB0cmlnZ2VycyBleGFjdGx5IG9uZSBydW4uCjIuICoqTWFudWFsIGRpc3BhdGNoOioqIEFjdGlvbnMgdGFiIOKGkiBgZmxlZXQtYmF0Y2hgIOKGkiAqUnVuIHdvcmtmbG93KiDihpIKICAgZ2l2ZSB0aGUgc3BlYyBwYXRoIChlLmcuIGBqb2JzL2V4YW1wbGVzL3NoYTI1Ni12ZXJpZnkuanNvbmApLgoKIyMgSG93IHRvIGNvbGxlY3QgcmVzdWx0cwoKLSBSZWFkIGBqb2JzL3Jlc3VsdHMvPGpvYl9pZD4uanNvbmAgaW4gdGhpcyByZXBvIChjb21taXR0ZWQgYnkgdGhlIGNvbGxlY3QKICBqb2IpLCBvciBkb3dubG9hZCB0aGUgYHJlc3VsdC08am9iX2lkPmAgYXJ0aWZhY3QgZnJvbSB0aGUgcnVuLgotIGBzdGF0dXM6ICJvayJgICsgYGNvbXBsZXRlOiB0cnVlYCBtZWFucyBldmVyeSBjaHVuayByZXBvcnRlZCBiYWNrIGFuZAogIGV2ZXJ5IGl0ZW0gY2hlY2tlZCBvdXQuCgojIyBMYXlvdXQKCi0gYC5naXRodWIvd29ya2Zsb3dzL2JhdGNoLnltbGAg4oCUIHBsYW4g4oaSIGZhbi1vdXQgKG1hdHJpeCkg4oaSIGNvbGxlY3QuCi0gYHdvcmtlci9gIOKAlCB0aGUgY2h1bmsgd29ya2VyIGFuZCB0aGUgZGV0ZXJtaW5pc3RpYyBzeW50aGV0aWMtZGF0YSBtb2R1bGUuCi0gYHRvb2xzL2Ag4oCUIHBsYW4gKHNwZWMg4oaSIG1hdHJpeCkgYW5kIGNvbGxlY3QgKGNodW5rIHJlc3VsdHMg4oaSIG1lcmdlZCBKU09OKS4KLSBgam9icy9leGFtcGxlcy9gIOKAlCB0d28gd29ya2luZyBleGFtcGxlIGpvYnMgb24gc3ludGhldGljIGRhdGEuCi0gYGpvYnMvcGVuZGluZy9gIOKAlCBkcm9wIGEgc3BlYyBoZXJlIHRvIGRpc3BhdGNoIGl0LgotIGBqb2JzL3Jlc3VsdHMvYCDigJQgbWVyZ2VkIHJlc3VsdHMgbGFuZCBoZXJlLgo=
+# fleet-batch
+
+The fleet's parallel batch tier: GitHub Actions runners used as disposable
+CPU workers for batch-shaped jobs (hash/verification sweeps, photo-batch
+chunks, test batteries, self-play simulations).
+
+A job is one JSON spec. The workflow fans it out across up to 20 parallel
+runners, each runner processes one chunk and pushes its result out during
+the run, and a collect step merges the chunk results into a single JSON
+document committed back to `jobs/results/<job_id>.json`.
+
+## Standing rules (non-negotiable)
+
+- **Public code only.** This repository is public. Anything in it is
+  world-readable, forever.
+- **No secrets, ever.** No credentials, tokens or keys in code, specs,
+  results or commit history. Optional integrations (R2) are wired only
+  through repository secrets placed by the owner.
+- **No personal data.** Job specs and results carry synthetic or
+  non-personal data only. Real personal workloads stay on fleet hardware.
+- **Batch-shaped work only.** A job spins up, runs, and dies. Never use
+  this as a disguised always-on server, tunnel, or miner — that breaks
+  GitHub's terms and this tier's reason to exist.
+- **Results are temporary.** Artifacts expire after 7 days; the merged
+  result JSON committed to `jobs/results/` is the durable copy, and it is
+  small by design.
+- **£0.** Public-repo standard runners are free under GitHub's published
+  terms. If that ever changes, this tier stops rather than bills.
+
+## The worker contract
+
+Job spec (JSON):
+
+```json
+{
+  "job_id": "20261214-example",
+  "job_type": "sha256_verify",
+  "chunks": 4,
+  "params": { "...": "job-type specific" }
+}
+```
+
+- `job_id` — slug-safe unique id; results land at `jobs/results/<job_id>.json`.
+- `job_type` — `sha256_verify` or `photo_chunk` (see `worker/run_job.py`).
+- `chunks` — 1..20. Chunk *i* processes items where `index % chunks == i`.
+- `params` — for `sha256_verify`: `entries: [{name, seed, size, expected_sha256}]`;
+  for `photo_chunk`: `images: [{name, seed, width, height}]`.
+
+Chunk result (one per runner) and merged result (one per job) are JSON in
+the fleet's structured agent-comms format — see `tools/collect.py` for the
+merged shape.
+
+## How to dispatch a job
+
+1. **Push dispatch (how Maestro does it):** commit a spec file to
+   `jobs/pending/<job_id>.json`. The push triggers exactly one run.
+2. **Manual dispatch:** Actions tab → `fleet-batch` → *Run workflow* →
+   give the spec path (e.g. `jobs/examples/sha256-verify.json`).
+
+## How to collect results
+
+- Read `jobs/results/<job_id>.json` in this repo (committed by the collect
+  job), or download the `result-<job_id>` artifact from the run.
+- `status: "ok"` + `complete: true` means every chunk reported back and
+  every item checked out.
+
+## Layout
+
+- `.github/workflows/batch.yml` — plan → fan-out (matrix) → collect.
+- `worker/` — the chunk worker and the deterministic synthetic-data module.
+- `tools/` — plan (spec → matrix) and collect (chunk results → merged JSON).
+- `jobs/examples/` — two working example jobs on synthetic data.
+- `jobs/pending/` — drop a spec here to dispatch it.
+- `jobs/results/` — merged results land here.
