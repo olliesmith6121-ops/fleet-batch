@@ -1,1 +1,56 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDb2xsZWN0IHN0ZXA6IG1lcmdlIGV2ZXJ5IGNodW5rIHJlc3VsdCBmb3IgYSBqb2IgaW50byBvbmUgSlNPTiBkb2N1bWVudC4KClVzYWdlOiBjb2xsZWN0LnB5IC0tcmVzdWx0cy1kaXIgRElSIC0tc3BlYyBTUEVDIC0tb3V0IE9VVApSZWFkcyBjaHVuay1yZXN1bHQtKi5qc29uIGZyb20gRElSLCBzb3J0cyBieSBjaHVuayBpbmRleCwgYW5kIHdyaXRlczoKICB7ImpvYl9pZCIsICJqb2JfdHlwZSIsICJzdGF0dXMiLCAiY2h1bmtzX2V4cGVjdGVkIiwgImNodW5rc19yZWNlaXZlZCIsCiAgICJjb21wbGV0ZSI6IGJvb2wsICJyZXN1bHRzIjogW2NodW5rIHJlc3VsdHMgaW4gb3JkZXJdLAogICAic3VtbWFyeSI6IHsiaXRlbXNfdG90YWwiLCAiaXRlbXNfb2siLCAiY3B1X3Nfc3VtIiwgImNwdV9zX21heCJ9fQoiIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBnbG9iCmltcG9ydCBqc29uCgoKZGVmIG1haW4oKToKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLXJlc3VsdHMtZGlyIiwgcmVxdWlyZWQ9VHJ1ZSkKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1zcGVjIiwgcmVxdWlyZWQ9VHJ1ZSkKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1vdXQiLCByZXF1aXJlZD1UcnVlKQogICAgYXJncyA9IGFwLnBhcnNlX2FyZ3MoKQoKICAgIHdpdGggb3BlbihhcmdzLnNwZWMpIGFzIGY6CiAgICAgICAgc3BlYyA9IGpzb24ubG9hZChmKQogICAgZXhwZWN0ZWQgPSBpbnQoc3BlY1siY2h1bmtzIl0pCgogICAgY2h1bmtzID0gW10KICAgIGZvciBwYXRoIGluIHNvcnRlZChnbG9iLmdsb2IoZiJ7YXJncy5yZXN1bHRzX2Rpcn0vY2h1bmstcmVzdWx0LSouanNvbiIpKToKICAgICAgICB3aXRoIG9wZW4ocGF0aCkgYXMgZjoKICAgICAgICAgICAgY2h1bmtzLmFwcGVuZChqc29uLmxvYWQoZikpCiAgICBjaHVua3Muc29ydChrZXk9bGFtYmRhIGM6IGNbImNodW5rIl0pCgogICAgaXRlbXNfdG90YWwgPSBzdW0oY1sic3RhdHMiXVsiaXRlbXNfcHJvY2Vzc2VkIl0gZm9yIGMgaW4gY2h1bmtzKQogICAgaXRlbXNfb2sgPSBzdW0oMSBmb3IgYyBpbiBjaHVua3MgZm9yIGl0IGluIGNbIml0ZW1zIl0gaWYgaXRbIm9rIl0pCiAgICBtZXJnZWQgPSB7CiAgICAgICAgImpvYl9pZCI6IHNwZWNbImpvYl9pZCJdLAogICAgICAgICJqb2JfdHlwZSI6IHNwZWNbImpvYl90eXBlIl0sCiAgICAgICAgInN0YXR1cyI6ICJvayIgaWYgKGxlbihjaHVua3MpID09IGV4cGVjdGVkIGFuZCBhbGwoY1sic3RhdHVzIl0gPT0gIm9rIiBmb3IgYyBpbiBjaHVua3MpKSBlbHNlICJmYWlsZWQiLAogICAgICAgICJjaHVua3NfZXhwZWN0ZWQiOiBleHBlY3RlZCwKICAgICAgICAiY2h1bmtzX3JlY2VpdmVkIjogbGVuKGNodW5rcyksCiAgICAgICAgImNvbXBsZXRlIjogbGVuKGNodW5rcykgPT0gZXhwZWN0ZWQsCiAgICAgICAgInJlc3VsdHMiOiBjaHVua3MsCiAgICAgICAgInN1bW1hcnkiOiB7CiAgICAgICAgICAgICJpdGVtc190b3RhbCI6IGl0ZW1zX3RvdGFsLAogICAgICAgICAgICAiaXRlbXNfb2siOiBpdGVtc19vaywKICAgICAgICAgICAgImNwdV9zX3N1bSI6IHJvdW5kKHN1bShjWyJzdGF0cyJdWyJlbGFwc2VkX3MiXSBmb3IgYyBpbiBjaHVua3MpLCAzKSwKICAgICAgICAgICAgImNwdV9zX21heCI6IG1heCgoY1sic3RhdHMiXVsiZWxhcHNlZF9zIl0gZm9yIGMgaW4gY2h1bmtzKSwgZGVmYXVsdD0wKSwKICAgICAgICB9LAogICAgfQogICAgd2l0aCBvcGVuKGFyZ3Mub3V0LCAidyIpIGFzIGY6CiAgICAgICAganNvbi5kdW1wKG1lcmdlZCwgZiwgaW5kZW50PTEsIHNvcnRfa2V5cz1UcnVlKQogICAgcHJpbnQoZiJtZXJnZWQge2xlbihjaHVua3MpfS97ZXhwZWN0ZWR9IGNodW5rcyBmb3Ige3NwZWNbJ2pvYl9pZCddfTogIgogICAgICAgICAgZiJ7aXRlbXNfb2t9L3tpdGVtc190b3RhbH0gaXRlbXMgb2ssIHN0YXR1cz17bWVyZ2VkWydzdGF0dXMnXX0iKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Collect step: merge every chunk result for a job into one JSON document.
+
+Usage: collect.py --results-dir DIR --spec SPEC --out OUT
+Reads chunk-result-*.json from DIR, sorts by chunk index, and writes:
+  {"job_id", "job_type", "status", "chunks_expected", "chunks_received",
+   "complete": bool, "results": [chunk results in order],
+   "summary": {"items_total", "items_ok", "cpu_s_sum", "cpu_s_max"}}
+"""
+import argparse
+import glob
+import json
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--results-dir", required=True)
+    ap.add_argument("--spec", required=True)
+    ap.add_argument("--out", required=True)
+    args = ap.parse_args()
+
+    with open(args.spec) as f:
+        spec = json.load(f)
+    expected = int(spec["chunks"])
+
+    chunks = []
+    for path in sorted(glob.glob(f"{args.results_dir}/chunk-result-*.json")):
+        with open(path) as f:
+            chunks.append(json.load(f))
+    chunks.sort(key=lambda c: c["chunk"])
+
+    items_total = sum(c["stats"]["items_processed"] for c in chunks)
+    items_ok = sum(1 for c in chunks for it in c["items"] if it["ok"])
+    merged = {
+        "job_id": spec["job_id"],
+        "job_type": spec["job_type"],
+        "status": "ok" if (len(chunks) == expected and all(c["status"] == "ok" for c in chunks)) else "failed",
+        "chunks_expected": expected,
+        "chunks_received": len(chunks),
+        "complete": len(chunks) == expected,
+        "results": chunks,
+        "summary": {
+            "items_total": items_total,
+            "items_ok": items_ok,
+            "cpu_s_sum": round(sum(c["stats"]["elapsed_s"] for c in chunks), 3),
+            "cpu_s_max": max((c["stats"]["elapsed_s"] for c in chunks), default=0),
+        },
+    }
+    with open(args.out, "w") as f:
+        json.dump(merged, f, indent=1, sort_keys=True)
+    print(f"merged {len(chunks)}/{expected} chunks for {spec['job_id']}: "
+          f"{items_ok}/{items_total} items ok, status={merged['status']}")
+
+
+if __name__ == "__main__":
+    main()
